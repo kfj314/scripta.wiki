@@ -19,6 +19,19 @@ shown live and the markers hide themselves, except on the line the cursor is on,
 **Enter** continues a list; **Enter** on an empty list item ends it. The **Novel chapter** type indents first lines,
 removes paragraph gaps and centers the H1 chapter title.
 
+### YAML properties
+
+Notes from Obsidian and similar apps often start with a block of properties (YAML front matter) between two `---`
+lines. **Settings > YAML properties** decides what Scripta does with it:
+
+| Choice | What you see |
+|---|---|
+| **show** | the whole block, in slightly smaller text |
+| **hide, open below** | the block is collapsed and files open on the first line after it; move the cursor up into it to expand and edit it |
+| **hide + lock** | only the opening `---` shows, as a reminder the file has properties; the cursor stays below it and the block can't be changed |
+
+Only `.md` files are affected, and only when the very first line is `---`.
+
 ## Keyboard shortcuts
 
 | Keys | Action |
@@ -60,6 +73,7 @@ battery percentage. Turn it off in **Settings > Status bar while writing** for a
 |---|---|
 | **Dark theme** | light text on dark |
 | **Typewriter scrolling** | keeps the line you're typing at a fixed height on screen |
+| **YAML properties** | show, hide or hide and lock the properties block at the top of `.md` files ([details](#yaml-properties)) |
 | **Autosave after** | 5 to 120 seconds of quiet before saving |
 | **Word goal** | default session goal shown in the status bar |
 | **Sleep after idle** | minutes before deep sleep; press **BOOT** or **KEY** to wake (a keyboard can't wake it) |
